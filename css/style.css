@@ -1,0 +1,23 @@
+table{
+    border: 2px solid;
+    border-collapse: collapse;
+}
+td{
+    border: 2px solid;
+}
+th{
+    border: 2px solid;
+}
+svg {
+ width: 800px;
+ height: 400px;
+}
+
+svg path, line {
+ fill: none;
+ stroke: black;
+ width: 1px;
+ }
+ svg text {
+ font: 8px Verdana;
+}
